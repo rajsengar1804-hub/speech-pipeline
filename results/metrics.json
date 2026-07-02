@@ -1,0 +1,17 @@
+{
+  "model": "facebook/wav2vec2-base-960h",
+  "num_samples": 30,
+  "word_error_rate": 0.0474,
+  "character_error_rate": 0.0156,
+  "latency_seconds": {
+    "mean": 0.5507,
+    "median": 0.3579,
+    "min": 0.1292,
+    "max": 2.3142
+  },
+  "per_sample_wer": {
+    "mean": 0.0371,
+    "min": 0.0,
+    "max": 0.25
+  }
+}
